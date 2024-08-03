@@ -29,7 +29,7 @@
 
 # AWS 글로벌 인프라의 이해
 
-[[Section01/Untitled.png]]
+[[Untitled.png]]
 
 - 리전 : 가용영역 위에 존재
 - 가용영역 : 하나 이상의 데이터 센터의 모음
