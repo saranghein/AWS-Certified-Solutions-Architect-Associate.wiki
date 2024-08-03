@@ -4,8 +4,8 @@
 첨부된 이미지, 내용에 대한 저작권은 해당 인강 사이트에 있습니다.
 
 자세한 내용이나 실습내용은 해당 인강에서 잘 다뤄주고 있으니 수강하시길 추천드립니다.
-1. [[Section01 - AWS 시작하기|Section01/Section01]]
-2. [[Section02 - Identity and Access Management(IAM)|Section02/Section02]]
+1. [[Section01 - AWS 시작하기|Section01]]
+2. [[Section02 - Identity and Access Management(IAM)|Section02]]
 3. Section03 - 컴퓨팅 - EC2
 4. Section04 - Elastic Load Balancing(ELB)
 5. Section05 - EC2 Auto Scaling
