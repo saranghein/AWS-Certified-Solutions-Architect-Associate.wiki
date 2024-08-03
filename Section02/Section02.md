@@ -17,7 +17,7 @@
 # IAM 자격증명 - 사용자, 그룹, 역할, 정책
 
 <p align="center">
-<img src="Untitled.png">
+<img src="Section02-Untitled.png">
 </p>
 사용자 = 한 사람의 개인<br>
 역할 = 한 사람의 개인에 속하지 않고 누구에게나 할당할 수 있는 아이디 
@@ -87,7 +87,7 @@
 - IAM 사용자 또는 역할에 **최대 권한을 제한** 하는 기능
 - **AWS 전체 권한을 가지고 있어도 권한 경계에 대한 권한 범위로 축소되어 적용 됨**
 
-<p align="center"><img src="Untitled3.png"></p>
+<p align="center"><img src="Section02-Untitled03.png"></p>
     
 
 ## IAM 역할
@@ -137,7 +137,7 @@
 </details>
 
 <p align="center">
-<img src="Untitled4.png"></p>
+<img src="Section02-Untitled04.png"></p>
     
 
 ### IAM – 역할이 사용되는 시나리오 (IAM 사용자에게 역할 부여)
@@ -155,7 +155,7 @@ IAM 사용자에게 정책을 연결해서 AWS 서비스 액세스 하는 것이
     - 이 정책을 STS(임시 토큰 서비스) Assume role을 통해 IAM 유저와 연결
     - IAM 유저가 역할을 통해서 S3 서비스, RDS 서비스에 액세스할 수 있는 권한을 갖게 됨
     <p align="center">
-    <img src="Untitled5.png"></p>
+    <img src="Section02-Untitled05.png"></p>
     
 - 부여된 역할 사용 방법
     - IAM 콘솔을 사용하는 계정의 IAM 사용자가 역할을 전환하여 콘솔에서 해당 역할의 권한을 **임시로 사용**
@@ -169,7 +169,7 @@ IAM 사용자에게 정책을 연결해서 AWS 서비스 액세스 하는 것이
 <details><summary>정책 예</summary>
 	
 <p align="center">
-<img src="Untitled6.png">
+<img src="Section02-Untitled06.png">
 </p>
   
 - 역할을 만들 때 신뢰 정책을 생성, JSON 형식, 정책과 구조가 동일
