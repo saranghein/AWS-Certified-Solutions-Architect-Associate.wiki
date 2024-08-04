@@ -1,5 +1,3 @@
-# Section 01 - AWS 시작하기
-
 # AWS 비용 관리
 
 ## [AWS Budgets](https://us-east-1.console.aws.amazon.com/billing/home?region=us-east-1#/budgets/overview) - 예산
@@ -69,7 +67,7 @@
 
 | 일반적인 전송                                             |엣지 네트워크 전송|
 |-----------------------------------------------------|---|
-| [[https://github.com/saranghein/AWS-Certified-Solutions-Architect-Associate/blob/main/Section01/Untitled02.png]]               |[[https://github.com/saranghein/AWS-Certified-Solutions-Architect-Associate/blob/main/Section01/Untitled03.png]]|
+| [[https://github.com/saranghein/AWS-Certified-Solutions-Architect-Associate/blob/main/Section01/Untitled03.png]]               |[[https://github.com/saranghein/AWS-Certified-Solutions-Architect-Associate/blob/main/Section01/Untitled04.png]]|
 | 속도가 느림<br><br>1. 사용자가 콘텐츠를 요청하면 서버가 있는 리전의 오리진에서 전송 |엣지 로케이션은 사용자 근처에 존재<br>가까운 거리에서 데이터를 받아오므로 사용자가 빠른 속도로 데이터를 받아오게 됨<br><br>1. 사용자가 콘텐츠를 최초 요청하면 서버가 있는 리전의 오리진에서 사용자와 가까운 Edge Location으로 전송<br>2. 사용자는 지리적으로 가까운 Edge Location에서 콘텐츠 전송<br>3. 사용자가 이후 동일한 콘텐츠를 요청하면 Edge Location에서 콘텐츠 전송(캐싱)<br><br>오리진에서 데이터를 받아오지 않고 엣지 로케이션에서 받아오므로 더 빠르게 데이터를 전송받을 수 있음|
 
 - 글로벌 배포서비스인 AWS CloudFront, Global Accelerator에서 대표적으로 사용
@@ -79,4 +77,4 @@
 - 엣지로케이션과 AWS 리전, 가용영역끼리는 고속 네트워크로 연결되어 있음
     - 빠른 속도로 데이터를 전송
 
-[[https://github.com/saranghein/AWS-Certified-Solutions-Architect-Associate/blob/main/Section01/Untitled04.png]]
+[[https://github.com/saranghein/AWS-Certified-Solutions-Architect-Associate/blob/main/Section01/Untitled05.png]]
